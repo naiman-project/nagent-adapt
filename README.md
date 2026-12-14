@@ -45,7 +45,7 @@ dependencies {
 }
 ```
 
-After that, you can use the normative agent architecture in the `.jcm` file to define agents. For example, to define an agent `alice` using the `ANormativeAgentSAI` architecture:
+After that, you can use the different normative agent architectures in the `.jcm` file of your project. For example, to define an agent `alice` using the `ANormativeAgentSAI` architecture:
 
 ```
 agent alice {
@@ -53,6 +53,12 @@ agent alice {
 }
 ```
 where `src/reg/alice_norms.npl` defines the regulative norms and sanction-rules and `src/reg/alice_constitutive.sai` defines the constitutive norms for the agent alice.
+
+Available `ag-class` are:
+
+- `adaptation.agent.ANormativeAgentNPL("src/reg/alice_norms.npl")`: Agent architecture with regulative norms and sanction rules specified in the `.npl` file with adaptation actions available.
+- `adaptation.agent.NormativeAgentSAI("src/reg/alice_norms.npl", "src/reg/alice_constitutive.sai")`: Agent architecture with regulative norms and sanction rules specified in the `.npl` file and constitutive norms specified in the `.sai` file *without* adaptation actions.
+- `adaptation.agent.ANormativeAgentSAI("src/reg/alice_norms.npl", "src/reg/alice_constitutive.sai")`: Agent architecture with regulative norms and sanction rules specified in the `.npl` file and constitutive norms specified in the `.sai` file with adaptation actions available.
 
 ## Example
 
