@@ -36,7 +36,7 @@ To use the extended normative agent architecture in a JaCaMo project, it is requ
 ```
 repositories {
     maven { url "https://raw.githubusercontent.com/jacamo-lang/mvn-repo/master" }
-    maven { url "https://raw.githubusercontent.com/yan-elena/mvn-repo/refs/heads/main" }
+    maven { url "https://raw.githubusercontent.com/naiman-project/mvn-repo/refs/heads/main" }
 }
 
 dependencies {
